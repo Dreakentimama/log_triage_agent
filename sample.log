@@ -1,0 +1,5 @@
+Accepted password for alice from 192.0.2.10
+Failed password for root from 203.0.113.5
+sudo: bob : COMMAND=/usr/bin/cat /etc/shadow
+GET /index.html 200
+GET /../../etc/passwd 403
